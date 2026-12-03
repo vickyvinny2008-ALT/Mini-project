@@ -31,3 +31,13 @@ PageNest is a beginner-friendly Online Bookstore website created using HTML and 
 
 ## Note
 This is a front-end academic mini-project. The book information is sample content, and the contact form is a visual demonstration only.
+
+
+## Page Previews
+Visual page previews are available in the `screenshots` folder:
+- `home-preview.svg`
+- `books-preview.svg`
+- `about-preview.svg`
+- `contact-preview.svg`
+
+These are SVG preview images of the page layouts, not browser-captured screenshots.
