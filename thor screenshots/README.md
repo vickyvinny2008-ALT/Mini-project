@@ -1,6 +1,7 @@
 # Thor screenshots
 
-This folder contains the actual browser captures of the Online Bookstore interface:
-- thor-homepage.jpg — desktop homepage
-- thor-mobile.jpg — narrow/mobile layout
+Actual browser captures of the Online Bookstore interface are stored here:
+- [thor-homepage.svg](./thor-homepage.svg) — desktop homepage capture
+- [thor-mobile.svg](./thor-mobile.svg) — narrow/mobile layout capture
 
+Open either SVG file on GitHub to view the embedded screenshot.
