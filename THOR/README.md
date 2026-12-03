@@ -1,28 +1,28 @@
 # THOR — Books & Stories
 
-A responsive modern online bookstore interface built with HTML, CSS and vanilla JavaScript. Warm cream palette, editorial typography and CSS-designed book covers.
+A responsive modern online bookstore interface built using **HTML5 and CSS3 only**. No JavaScript is used.
 
-## Structure
-- index.html — page content and layout
-- style.css — responsive styling
-- script.js — search, category filters, bag counter, mobile navigation and newsletter interaction
+## Files
+- `index.html` — website content and layout
+- `style.css` — design, responsive styling, CSS-only mobile navigation
+- `README.md` — project documentation
 
 ## Features
+- Modern cream-coloured bookstore design
 - Responsive desktop and mobile layout
-- Featured books and categories
-- Search by title or author
-- Filter books by category
-- Add-to-bag interaction with live count
-- Newsletter form with browser validation
-- Smooth in-page navigation
+- CSS-designed featured book covers
+- Category navigation using in-page links
+- Book enquiry links using email
+- CSS-only mobile navigation
+- Smooth scrolling and hover effects
 
 ## Run in VS Code
 1. Open the THOR folder in Visual Studio Code.
-2. Open index.html.
-3. Right-click and choose Open with Live Server (if installed).
-4. Otherwise, open index.html directly in Chrome.
+2. Open `index.html`.
+3. Right-click and select **Open with Live Server**, if installed.
+4. Otherwise, open `index.html` directly in Chrome.
 
-No build tools or package installation are required. An internet connection is needed only for Google Fonts.
+No build tools or package installation are required. Internet is needed only for Google Fonts.
 
 ## Note
-This is a front-end demonstration. Bag and newsletter interactions run in the browser; no payment, inventory, account or email backend is connected.
+This is a front-end demonstration. Book enquiry links open the visitor's email application. No cart, payment gateway, database or newsletter backend is connected.
