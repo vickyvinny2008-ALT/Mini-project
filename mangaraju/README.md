@@ -24,7 +24,6 @@ mangaraju/
 ├── style.css
 ├── README.md
 └── screenshots/
-    ├── homepage.png
     └── homepage.svg
 ```
 
