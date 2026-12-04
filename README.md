@@ -1,39 +1,37 @@
-# PageTurner — Online Bookstore Interface
+# PageTurn — Online Bookstore Interface
 
-A clean, responsive online bookstore landing page built using **HTML5 and CSS3 only**. This beginner-friendly mini project demonstrates a bookstore homepage with navigation, a hero section, category cards, featured books, prices, and a footer.
+A responsive, static online bookstore homepage built using **HTML5 and CSS3 only**.
 
 ## Features
-- Responsive layout for desktop and mobile screens
-- Navigation links to page sections
-- Hero banner with a CSS-drawn book illustration
-- Four book categories
-- Popular books section with CSS book-cover designs
-- Simple, accessible semantic HTML
-- No JavaScript, frameworks, backend, or database
-
-## Project structure
-```text
-karthik/
-├── index.html
-├── style.css
-├── README.md
-└── screenshots/
-    ├── homepage.png
-    └── books-section.png
-```
-
-## How to run
-1. Download or clone this project.
-2. Open the `karthik` folder.
-3. Double-click `index.html` to open it in a web browser.
-4. Resize the browser to see the responsive mobile layout.
+- Clean bookstore landing page with a hero section
+- Browse-by-category cards
+- Bestseller book cards with sample prices and ratings
+- Responsive layout for desktop and mobile
+- CSS-only visual book covers (no external images required)
 
 ## Technologies
 - HTML5
 - CSS3
+- Google Fonts (DM Sans and Playfair Display)
+
+## Project structure
+```text
+mohith/
+├── index.html
+├── style.css
+├── README.md
+└── screenshots/
+    ├── desktop-preview.png
+    └── mobile-preview.png
+```
+
+## Run locally
+1. Download or clone this project.
+2. Open `index.html` in any modern web browser.
+3. No installation, server, or JavaScript is required.
 
 ## Note
-This is a front-end interface/demo only. Wishlist and navigation elements are visual links; there is no checkout, account system, cart processing, or JavaScript functionality. The sample book titles, authors, and prices are demonstration content.
+This is a front-end interface demonstration. Search, cart, login, checkout, and payment are not connected to a backend. Book names, prices, and ratings are sample content.
 
 ## Author
-Karthik
+Mohith

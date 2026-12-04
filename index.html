@@ -3,58 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PageTurner | Online Bookstore</title>
+  <title>PageTurn — Online Bookstore</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="#">Page<span>Turner</span><small>BOOKS & MORE</small></a>
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a><a href="#categories">Categories</a><a href="#bestsellers">Bestsellers</a><a href="#about">About</a>
-    </nav>
-    <a class="cart" href="#bestsellers">♡ <span>My Wishlist</span></a>
+  <header class="topbar">
+    <a class="brand" href="#">Page<span>Turn</span><small>BOOKSTORE</small></a>
+    <nav><a class="active" href="#home">Home</a><a href="#categories">Categories</a><a href="#bestsellers">Bestsellers</a><a href="#about">About</a></nav>
+    <a class="cart" href="#bestsellers">♡ <span>Wishlist</span></a>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
         <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
-        <h1>Stories that stay<br><em>with you.</em></h1>
-        <p class="hero-text">Discover your next favourite read. Explore handpicked books, timeless classics and fresh new voices.</p>
-        <a class="primary-btn" href="#bestsellers">Explore books <span>→</span></a>
-        <div class="hero-note"><strong>10,000+</strong><span>books waiting to be explored</span></div>
+        <h1>Find your next<br><em>great read.</em></h1>
+        <p class="intro">Explore stories that inspire, ideas that stay, and books you'll want to read again.</p>
+        <a class="primary-btn" href="#bestsellers">Explore books <span>↗</span></a>
+        <div class="proof"><div class="avatars"><b>A</b><b>M</b><b>R</b></div><span><strong>10,000+</strong> readers and counting</span></div>
       </div>
-      <div class="hero-art" aria-label="Decorative illustration of books">
-        <div class="sun"></div><div class="plant">✦</div>
-        <div class="book book-one"><b>THE ART<br>OF SLOW<br>LIVING</b><small>FIND YOUR<br>OWN PACE</small></div>
-        <div class="book book-two"><b>THE<br>WILD<br>GARDEN</b><small>GROW<br>WILD</small></div>
-        <div class="book book-three"><b>WORDS<br>TO LIVE<br>BY</b><small>A LITTLE<br>INSPIRATION</small></div>
-        <div class="shelf"></div>
+      <div class="hero-art">
+        <div class="sun"></div><div class="book-shadow"></div>
+        <div class="book-cover"><div class="cover-top">THE ART OF</div><div class="cover-title">SLOW<br>LIVING</div><div class="cover-line"></div><div class="cover-author">A GUIDE TO MINDFUL DAYS</div></div>
+        <div class="floating-note">A little time<br>for yourself ✦</div>
       </div>
     </section>
 
-    <section class="categories section" id="categories">
-      <div class="section-heading"><div><p class="eyebrow">FIND YOUR GENRE</p><h2>Browse categories</h2></div><a href="#bestsellers">View all books ↗</a></div>
+    <section class="section categories" id="categories">
+      <div class="section-head"><div><p class="eyebrow">BROWSE BY MOOD</p><h2>What are you in the mood for?</h2></div><a href="#bestsellers">View all categories ↗</a></div>
       <div class="category-grid">
-        <a class="category c1" href="#bestsellers"><span>✦</span><b>Fiction</b><small>Stories & imagination</small></a>
-        <a class="category c2" href="#bestsellers"><span>⌁</span><b>Self Growth</b><small>Learn something new</small></a>
-        <a class="category c3" href="#bestsellers"><span>❋</span><b>Romance</b><small>Love in every page</small></a>
-        <a class="category c4" href="#bestsellers"><span>◈</span><b>Children</b><small>Little big adventures</small></a>
+        <a class="category c1" href="#bestsellers"><span>01</span><strong>Fiction</strong><small>Stories to get lost in</small></a>
+        <a class="category c2" href="#bestsellers"><span>02</span><strong>Self Growth</strong><small>Become your best self</small></a>
+        <a class="category c3" href="#bestsellers"><span>03</span><strong>Mystery</strong><small>Turn the next page</small></a>
+        <a class="category c4" href="#bestsellers"><span>04</span><strong>Knowledge</strong><small>Curiosity starts here</small></a>
       </div>
     </section>
 
-    <section class="bestsellers section" id="bestsellers">
-      <div class="section-heading"><div><p class="eyebrow">READERS' FAVOURITES</p><h2>Popular this week</h2></div><a href="#bestsellers">Explore collection ↗</a></div>
+    <section class="section bestsellers" id="bestsellers">
+      <div class="section-head"><div><p class="eyebrow">READER FAVOURITES</p><h2>Books worth the bookmark.</h2></div><a href="#bestsellers">See all books ↗</a></div>
       <div class="book-grid">
-        <article class="product"><div class="cover cover-a"><small>THE<br>QUIET</small><b>HOURS</b><i>A NOVEL</i></div><p class="genre">FICTION</p><h3>The Quiet Hours</h3><p class="author">by Eliza Bennett</p><div class="price">₹399 <del>₹499</del></div></article>
-        <article class="product"><div class="cover cover-b"><small>MAKE SPACE FOR</small><b>GROWTH</b><i>ONE DAY AT A TIME</i></div><p class="genre">SELF GROWTH</p><h3>Small Steps, Big Change</h3><p class="author">by Daniel Brooks</p><div class="price">₹349 <del>₹425</del></div></article>
-        <article class="product"><div class="cover cover-c"><small>THE</small><b>BLUE<br>BETWEEN</b><i>A LOVE STORY</i></div><p class="genre">ROMANCE</p><h3>The Blue Between</h3><p class="author">by Mia Collins</p><div class="price">₹429 <del>₹520</del></div></article>
-        <article class="product"><div class="cover cover-d"><small>AN INTRODUCTION TO</small><b>THE<br>UNIVERSE</b><i>FOR CURIOUS MINDS</i></div><p class="genre">SCIENCE</p><h3>Curious Universe</h3><p class="author">by A. R. Wilson</p><div class="price">₹499 <del>₹599</del></div></article>
+        <article class="book-card"><div class="book-visual v1"><div class="mini-book"><small>THE</small><b>QUIET<br>OCEAN</b><i>FIND YOUR CALM</i></div><span class="tag">BESTSELLER</span></div><p class="genre">FICTION</p><h3>The Quiet Ocean</h3><p class="author">by Eliza Morgan</p><div class="price-row"><strong>₹399</strong><del>₹499</del><span>★★★★★</span></div></article>
+        <article class="book-card"><div class="book-visual v2"><div class="mini-book"><small>MAKE</small><b>IT<br>HAPPEN</b><i>ONE DAY AT A TIME</i></div><span class="tag">POPULAR</span></div><p class="genre">SELF GROWTH</p><h3>Make It Happen</h3><p class="author">by Daniel Brooks</p><div class="price-row"><strong>₹349</strong><del>₹450</del><span>★★★★★</span></div></article>
+        <article class="book-card"><div class="book-visual v3"><div class="mini-book"><small>THE LAST</small><b>CLUE</b><i>A NOVEL</i></div></div><p class="genre">MYSTERY</p><h3>The Last Clue</h3><p class="author">by A. K. Winters</p><div class="price-row"><strong>₹429</strong><del>₹525</del><span>★★★★☆</span></div></article>
+        <article class="book-card"><div class="book-visual v4"><div class="mini-book"><small>A LITTLE</small><b>MORE<br>FOCUS</b><i>THINK CLEARLY</i></div></div><p class="genre">KNOWLEDGE</p><h3>A Little More Focus</h3><p class="author">by Nia Carter</p><div class="price-row"><strong>₹299</strong><del>₹399</del><span>★★★★★</span></div></article>
       </div>
     </section>
 
-    <section class="quote" id="about"><p>“A book is a gift you can open again and again.”</p><span>— GARRISON KEILLOR</span></section>
+    <section class="quote" id="about"><p>“A book is a little world waiting<br>for you to walk into it.”</p><span>— THE PAGETURN PROMISE</span></section>
   </main>
-  <footer><a class="logo" href="#">Page<span>Turner</span><small>BOOKS & MORE</small></a><p>Made for curious minds. © 2026 PageTurner Bookstore.</p><a href="#home">Back to top ↑</a></footer>
+  <footer><a class="brand" href="#">Page<span>Turn</span><small>BOOKSTORE</small></a><p>Made for curious minds. © 2026 PageTurn.</p><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
