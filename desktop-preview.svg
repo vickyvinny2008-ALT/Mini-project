@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+<rect width="1440" height="1000" fill="#faf9f5"/><rect x="0" y="0" width="1440" height="82" fill="#faf9f5" stroke="#e8e7df"/>
+<circle cx="125" cy="41" r="16" fill="#294b3b"/><text x="119" y="48" font-family="Georgia" font-size="21" fill="white">P</text><text x="150" y="48" font-family="Arial" font-size="22" font-weight="bold" fill="#20251f">PageTurn</text>
+<g font-family="Arial" font-size="14" fill="#555d54"><text x="560" y="48">Discover</text><text x="670" y="48">Categories</text><text x="790" y="48">Bestsellers</text></g><rect x="1240" y="22" width="90" height="40" rx="3" fill="#294b3b"/><text x="1265" y="47" font-family="Arial" font-size="13" fill="white">Bag  0</text>
+<rect y="82" width="1440" height="485" fill="#f1f0e9"/><text x="145" y="170" font-family="Arial" font-size="13" letter-spacing="3" fill="#9a714b">YOUR NEXT CHAPTER STARTS HERE</text>
+<text x="145" y="260" font-family="Georgia" font-size="70" fill="#20251f">Find a book.</text><text x="145" y="340" font-family="Georgia" font-size="70" font-style="italic" fill="#58715c">Find your world.</text>
+<text x="145" y="390" font-family="Arial" font-size="16" fill="#697068">Stories worth staying up for, ideas worth thinking about,</text><text x="145" y="418" font-family="Arial" font-size="16" fill="#697068">and new favourites waiting to be discovered.</text>
+<rect x="145" y="450" width="170" height="52" fill="#294b3b"/><text x="170" y="482" font-family="Arial" font-size="14" fill="white">Explore books  ↗</text>
+<rect x="800" y="130" width="480" height="390" fill="#dfe4d9"/><circle cx="1110" cy="235" r="125" fill="#e8c99f"/><rect x="950" y="180" width="220" height="300" fill="#365443" transform="rotate(-5 1060 330)"/><text x="1010" y="285" font-family="Georgia" font-size="34" fill="#f5e9cc">THE</text><text x="1010" y="330" font-family="Georgia" font-size="34" fill="#f5e9cc">QUIET</text><text x="1010" y="375" font-family="Georgia" font-size="34" fill="#f5e9cc">GARDEN</text>
+<text x="145" y="650" font-family="Georgia" font-size="38" fill="#20251f">Explore categories</text>
+<g font-family="Arial"><rect x="145" y="690" width="260" height="140" fill="#f2e1d4"/><rect x="425" y="690" width="260" height="140" fill="#e6e1ed"/><rect x="705" y="690" width="260" height="140" fill="#dce8df"/><rect x="985" y="690" width="260" height="140" fill="#eee8d1"/>
+<g font-size="22" font-weight="bold" fill="#20251f"><text x="170" y="780">Fiction</text><text x="450" y="780">Self-growth</text><text x="730" y="780">Technology</text><text x="1010" y="780">Biography</text></g></g>
+</svg>
