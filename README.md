@@ -11,22 +11,6 @@ A clean, responsive online bookstore landing page built using **HTML5 and CSS3 o
 - Simple, accessible semantic HTML
 - No JavaScript, frameworks, backend, or database
 
-## Project structure
-```text
-karthik/
-├── index.html
-├── style.css
-├── README.md
-└── screenshots/
-    ├── homepage.png
-    └── books-section.png
-```
-
-## How to run
-1. Download or clone this project.
-2. Open the `karthik` folder.
-3. Double-click `index.html` to open it in a web browser.
-4. Resize the browser to see the responsive mobile layout.
 
 ## Technologies
 - HTML5
@@ -35,5 +19,4 @@ karthik/
 ## Note
 This is a front-end interface/demo only. Wishlist and navigation elements are visual links; there is no checkout, account system, cart processing, or JavaScript functionality. The sample book titles, authors, and prices are demonstration content.
 
-## Author
-Karthik
+
