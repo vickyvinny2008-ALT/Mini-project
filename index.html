@@ -3,57 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PageTurn — a clean online bookstore interface demo.">
-  <title>PageTurn | Online Bookstore</title>
+  <title>Page &amp; Paper | Online Bookstore</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="PageTurn home"><span class="brand-mark">P</span> PageTurn</a>
+    <a class="brand" href="#">PAGE<span>&amp;</span>PAPER</a>
     <nav aria-label="Main navigation">
-      <a href="#featured">Discover</a><a href="#categories">Categories</a><a href="#bestsellers">Bestsellers</a>
+      <a href="#home">Home</a><a href="#books">Books</a><a href="#categories">Categories</a><a href="#about">About</a>
     </nav>
-    <div class="header-actions"><a class="cart-btn" href="#bestsellers">Browse books ↘</a></div>
+    <a class="cart" href="#books">Your bag <span>02</span></a>
   </header>
 
   <main>
-    <section class="hero" id="featured">
+    <section class="hero" id="home">
       <div class="hero-copy">
-        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
-        <h1>Find a book.<br><em>Find your world.</em></h1>
-        <p class="hero-text">Stories worth staying up for, ideas worth thinking about, and new favourites waiting to be discovered.</p>
-        <a class="primary-btn" href="#bestsellers">Explore books <span>↗</span></a>
-        <div class="hero-note"><span class="avatars">● ● ●</span> Loved by readers everywhere</div>
+        <p class="eyebrow">A LITTLE ESCAPE, A BIG ADVENTURE</p>
+        <h1>Find your next<br><em>great read.</em></h1>
+        <p class="intro">Stories worth staying up for. Discover handpicked books, timeless classics, and fresh voices waiting on your shelf.</p>
+        <a class="button" href="#books">Explore books <span>↗</span></a>
+        <p class="small-note">Thoughtfully picked. Happily delivered.</p>
       </div>
-      <div class="hero-art" aria-label="Featured book illustration">
-        <div class="sun"></div><div class="book-shadow"></div>
-        <div class="book-cover"><div class="cover-small">A NOVEL</div><div class="cover-title">THE<br>QUIET<br>GARDEN</div><div class="cover-author">ELLA MORRIS</div><div class="cover-leaf">✳</div></div>
-        <div class="art-caption">EDITOR'S PICK <span>01 / 05</span></div>
-      </div>
-    </section>
-
-    <section class="section categories" id="categories">
-      <div class="section-heading"><div><p class="eyebrow">BROWSE YOUR MOOD</p><h2>Explore categories</h2></div><a class="text-link" href="#bestsellers">View all books ↗</a></div>
-      <div class="category-grid">
-        <a class="category-card peach" href="#bestsellers"><span>✦</span><strong>Fiction</strong><small>Stories & novels</small></a>
-        <a class="category-card lilac" href="#bestsellers"><span>◈</span><strong>Self-growth</strong><small>Become your best</small></a>
-        <a class="category-card mint" href="#bestsellers"><span>⌘</span><strong>Technology</strong><small>Ideas of tomorrow</small></a>
-        <a class="category-card yellow" href="#bestsellers"><span>☼</span><strong>Biography</strong><small>Lives that inspire</small></a>
+      <div class="hero-art" aria-label="Decorative book illustration">
+        <div class="sun"></div><div class="plant plant-one"></div><div class="plant plant-two"></div>
+        <div class="book book-back"><b>THE</b><strong>ART OF<br>SMALL<br>THINGS</strong><small>NOTES ON LIFE</small></div>
+        <div class="book book-front"><b>FIELD<br>NOTES</b><strong>WILD<br>MINDS</strong><small>A COLLECTION OF STORIES</small></div>
+        <div class="hero-caption">YOUR NEXT CHAPTER STARTS HERE</div>
       </div>
     </section>
 
-    <section class="section books-section" id="bestsellers">
-      <div class="section-heading"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>This week's favourites</h2></div><div class="filter-pills"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="fiction">Fiction</button><button class="filter" data-filter="growth">Growth</button><button class="filter" data-filter="tech">Tech</button></div></div>
-      <div class="book-grid" id="bookGrid">
-        <article class="book-card" data-category="fiction"><div class="book-visual book-one"><span>01</span><b>THE<br>LAST<br>LIGHT</b><small>J. PARKER</small></div><p class="book-category">FICTION</p><h3>The Last Light</h3><div class="book-bottom"><strong>₹399</strong><a class="add-btn" href="#featured">Discover book ↗</a></div></article>
-        <article class="book-card" data-category="growth"><div class="book-visual book-two"><span>02</span><b>SMALL<br>STEPS,<br>BIG DAYS</b><small>R. SHARMA</small></div><p class="book-category">SELF-GROWTH</p><h3>Small Steps, Big Days</h3><div class="book-bottom"><strong>₹449</strong><a class="add-btn" href="#featured">Discover book ↗</a></div></article>
-        <article class="book-card" data-category="tech"><div class="book-visual book-three"><span>03</span><b>THE<br>FUTURE<br>CODE</b><small>A. MEHTA</small></div><p class="book-category">TECHNOLOGY</p><h3>The Future Code</h3><div class="book-bottom"><strong>₹599</strong><a class="add-btn" href="#featured">Discover book ↗</a></div></article>
-        <article class="book-card" data-category="fiction"><div class="book-visual book-four"><span>04</span><b>BLUE<br>HOUR</b><small>M. WILSON</small></div><p class="book-category">FICTION</p><h3>Blue Hour</h3><div class="book-bottom"><strong>₹349</strong><a class="add-btn" href="#featured">Discover book ↗</a></div></article>
+    <section class="section" id="books">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE SHELF</p><h2>Reader favourites</h2></div>
+        <a class="text-link" href="#categories">Browse all books ↗</a>
+      </div>
+      <div class="book-grid">
+        <article class="book-card"><div class="cover cover-one"><span>THE<br>QUIET<br>HOURS</span><small>A NOVEL</small></div><p class="book-type">FICTION</p><h3>The Quiet Hours</h3><p class="author">by Eleanor Wells</p><p class="price">₹399 <del>₹499</del></p></article>
+        <article class="book-card"><div class="cover cover-two"><span>GROW<br>AT YOUR<br>OWN PACE</span><small>MINDFUL LIVING</small></div><p class="book-type">SELF-GROWTH</p><h3>Grow at Your Own Pace</h3><p class="author">by Mira James</p><p class="price">₹450 <del>₹550</del></p></article>
+        <article class="book-card"><div class="cover cover-three"><span>THE<br>LAST<br>LIGHTHOUSE</span><small>A MYSTERY</small></div><p class="book-type">MYSTERY</p><h3>The Last Lighthouse</h3><p class="author">by Oliver Reed</p><p class="price">₹520</p></article>
+        <article class="book-card"><div class="cover cover-four"><span>NOTES<br>FROM<br>ELSEWHERE</span><small>POEMS &amp; PROSE</small></div><p class="book-type">POETRY</p><h3>Notes from Elsewhere</h3><p class="author">by Anya Rose</p><p class="price">₹350</p></article>
       </div>
     </section>
 
-    <section class="newsletter"><div><p class="eyebrow">A LITTLE INSPIRATION, IN YOUR INBOX</p><h2>Good books. Great discoveries.</h2><p>Sign up for reading recommendations and special offers.</p></div><a class="newsletter-link" href="mailto:hello@example.com?subject=PageTurn%20reading%20list">Contact us to join ↗</a></section>
+    <section class="quote-band" id="categories">
+      <p class="eyebrow">FOR THE LOVE OF READING</p>
+      <h2>Every book opens<br>a <em>new door.</em></h2>
+      <p>Fiction · Non-fiction · Mystery · Poetry · Personal growth</p>
+    </section>
   </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">P</span> PageTurn</a><p>Made for curious minds. © 2026 PageTurn.</p><a href="#featured">Back to top ↑</a></footer>
+  <footer id="about"><a class="brand" href="#">PAGE<span>&amp;</span>PAPER</a><p>Good books. Good days. © 2026 Page &amp; Paper.</p><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
